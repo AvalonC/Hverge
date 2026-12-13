@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-/variants/
-/dist/
-/mcp.json
-/codex-mcp.toml
-.DS_Store
-Thumbs.db

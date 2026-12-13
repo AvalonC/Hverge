@@ -2,31 +2,41 @@
 <html lang="zh-Hans">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081628">
 <title>Hverge · 赫瓦格</title>
 <link rel="stylesheet" href="fonts/hverge.css">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#eff6f8;color:#081628;font:15px/1.5 system-ui,sans-serif}
+:root{--ink:#081628;--paper:#edf6ff;--ice:#74daff;--blue:#095ab7;--muted:#345778}
+::selection{background:var(--ice);color:var(--ink)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
 main,header{margin:auto;width:min(1200px,91vw)}header,.toolbar,footer,.caption{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-header{padding:24px 0}header strong{font-size:30px;letter-spacing:-1px}small,.caption,footer{font:13px/1.5 system-ui,sans-serif;letter-spacing:.05em}
-.toolbar{border-block:1px solid #a0aca7;padding:14px 0}button,select{border:1px solid #a0aca7;border-radius:3px;background:transparent;font:inherit;color:inherit;padding:6px 12px;cursor:pointer}
-button:hover,button[aria-pressed=true]{background:#081628;color:#eff6f8}input{accent-color:#127292}label{display:flex;gap:7px;align-items:center}
-textarea{width:100%;resize:vertical;display:block;font:19px/1.5 system-ui,sans-serif;color:inherit;background:transparent;border:0;padding:18px 4px}
-section{padding:24px 3%;background:#081628;color:#77e9ff}section.light{background:white;color:#081628}.caption{opacity:.85}
+header{padding:24px 0;color:var(--ink)}header strong{font-size:30px;letter-spacing:-1px}small,.caption,footer{font:13px/1.5 system-ui,sans-serif;letter-spacing:.05em}
+.toolbar{border-block:1px solid #7196ba;padding:14px 0}button,select{border:1px solid #7196ba;border-radius:3px;background:transparent;font:inherit;color:inherit;padding:6px 12px;cursor:pointer}
+button:hover,select:hover{border-color:var(--blue);background:#d9ecff}input{accent-color:var(--blue)}label{display:flex;gap:7px;align-items:center}
+textarea{width:100%;caret-color:var(--blue);resize:vertical;display:block;font:19px/1.5 system-ui,sans-serif;color:inherit;background:transparent;border:0;padding:18px 4px}
+section{padding:24px 3%;background:var(--ink);color:var(--ice)}section.light{background:white;color:var(--ink)}.caption{opacity:.85}
 .hv{font-family:Hverge,system-ui,sans-serif;line-height:1.38;font-synthesis:none;font-kerning:normal;overflow-wrap:anywhere;white-space:pre-wrap}
 #result{padding:18px 0 30px;min-height:1.7em}nav{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 30px}
-.row{border-top:1px solid #b8c2bd;display:grid;grid-template-columns:15% 42.5% 42.5%;align-items:center;padding:14px 0;cursor:pointer}
-.row:hover{background:#d2eef7}.row .hv{font-size:clamp(24px,4.7vw,62px);white-space:nowrap;overflow:hidden}.row .hv:last-child{font-style:italic}
-.row span{display:block;font-weight:400;font-size:13px;color:#3c5d71}.row b{font-size:18px}footer{border-top:1px solid;padding:20px 0 42px}
+.row{border-top:1px solid #abc8e3;display:grid;grid-template-columns:15% 42.5% 42.5%;align-items:center;padding:14px 0;cursor:pointer}
+.row:hover{background:#d9ecff}.row .hv{font-size:clamp(24px,4.7vw,62px);white-space:nowrap;overflow:hidden}.row .hv:last-child{font-style:italic}
+.row span{display:block;font-weight:400;font-size:13px;color:var(--muted)}.row b{font-size:18px}footer{border-top:1px solid;padding:20px 0 42px}
 @media(max-width:650px){.row{grid-template-columns:31% 69%}.row .hv{grid-column:2;font-size:7.2vw}.row b{grid-row:1/3}header small{font-size:11px}input[type=range]{width:100px}}
-header a,footer a{color:inherit;text-underline-offset:4px}
+header a,footer a{color:var(--blue);text-underline-offset:4px}
+header a:hover,footer a:hover{color:var(--ink)}
+.intro small,#styles,footer{color:var(--muted)}
+#rows .row b{color:var(--blue)}
+#rows .hv:hover,#rows .hv:focus-visible{color:var(--blue)}
+#stage.light{box-shadow:inset 0 0 0 1px #abc8e3}
+#stage.light .caption{color:var(--blue)}
 .cover{max-width:100%;width:100%;display:block;height:auto}
 .frame{max-width:1440px;margin:auto;background:#060e1c}
 .intro{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:32px 0 16px}
 h1{font-size:clamp(22px,2.8vw,34px);line-height:1.3;margin:0;letter-spacing:-.025em}
 blockquote{margin:0;line-height:1.7} .voices{display:none}
-#samples button[aria-pressed=true]{background:#102d46;color:white}
+#samples button[aria-pressed=true]{background:var(--ink);color:var(--ice);border-color:var(--ink)}
 @media(max-width:720px){.voices{display:flex;justify-content:space-between;gap:14px;margin:20px 0;font-size:clamp(12px,3.4vw,16px)}
-.voices blockquote:first-child{flex-shrink:0}.voices blockquote:last-child{font-family:Georgia,serif;color:#32566e}
+.voices blockquote:first-child{flex-shrink:0}.voices blockquote:last-child{font-family:Georgia,serif;color:var(--muted)}
 .row small{grid-column:2}.row small:last-child{display:none}.row small:nth-child(2)::after{content:'  +  ITALIC'}.row small:nth-child(2){font-size:11px}
 header{padding:16px 0}header strong{font-size:23px}.intro{margin:20px 0 12px}.toolbar{justify-content:flex-start;gap:12px}}
 </style>

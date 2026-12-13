@@ -4,7 +4,7 @@ Hverge 是一套六边形展示字体。适合标题、海报、编号、价格�
 
 ## 选择文件
 
-- 桌面版含 18 个独立的 TTF。安装 Desktop 目录下的全部字体后，重新启动排版软件。在源码包中，相同的文件位于 fonts 目录，文件名以 Hverge- 开头。
+- 桌面版含 18 个独立的 TTF。安装 Desktop 目录下的全部字体后，重新启动排版软件。
 - 网页版将 Web 目录整体复制到站点，引用 hverge.css。在 CSS 中设置 font-family 为 Hverge，font-weight 为 100 至 900 的整百数，font-style 为 normal 或 italic。建议设置 font-synthesis 为 none。仅需保留页面使用的字款和对应的 @font-face 声明。
 - 安装包的 Hverge.html 内嵌全部 18 款网页字体。用浏览器打开，点「给瑞」就能用不同的字重试排那三句英文。试排无需安装或联网。
 - 支持排版字族名称的应用会在 Hverge 下列出全部款式。传统四款式菜单会将 Regular、Italic、Bold、Bold Italic 归入 Hverge，其余字重以独立子族显示，各自配有斜体。
