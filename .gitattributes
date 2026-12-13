@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.xz binary
+*.png binary
+unicode18/data/* -text
