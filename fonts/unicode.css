@@ -1,0 +1,63 @@
+@font-face{font-family:"Hverge";font-weight:100;font-style:normal;src:url("Hverge-Thin.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:100;font-style:italic;src:url("Hverge-ThinItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:200;font-style:normal;src:url("Hverge-ExtraLight.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:200;font-style:italic;src:url("Hverge-ExtraLightItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:300;font-style:normal;src:url("Hverge-Light.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:300;font-style:italic;src:url("Hverge-LightItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:400;font-style:normal;src:url("Hverge-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:400;font-style:italic;src:url("Hverge-Italic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:500;font-style:normal;src:url("Hverge-Medium.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:500;font-style:italic;src:url("Hverge-MediumItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:600;font-style:normal;src:url("Hverge-SemiBold.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:600;font-style:italic;src:url("Hverge-SemiBoldItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:700;font-style:normal;src:url("Hverge-Bold.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:700;font-style:italic;src:url("Hverge-BoldItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:800;font-style:normal;src:url("Hverge-ExtraBold.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:800;font-style:italic;src:url("Hverge-ExtraBoldItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:900;font-style:normal;src:url("Hverge-Black.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Hverge";font-weight:900;font-style:italic;src:url("Hverge-BlackItalic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"NotoSansSC-Regular";src:url("../unicode18/data/NotoSansSC-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSans-Regular";src:url("../unicode18/data/NotoSans-Regular.ttf");font-display:swap;}
+@font-face{font-family:"AlariXuwasunJurchen-Regular";src:url("../unicode18/data/AlariXuwasunJurchen-Regular.otf");font-display:swap;}
+@font-face{font-family:"NotoMusic-Regular";src:url("../unicode18/data/NotoMusic-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansArabic-Regular";src:url("../unicode18/data/NotoSansArabic-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansArmenian-Regular";src:url("../unicode18/data/NotoSansArmenian-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansBengali-Regular";src:url("../unicode18/data/NotoSansBengali-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansCanadianAboriginal-Regular";src:url("../unicode18/data/NotoSansCanadianAboriginal-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansCherokee-Regular";src:url("../unicode18/data/NotoSansCherokee-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansCuneiform-Regular";src:url("../unicode18/data/NotoSansCuneiform-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansDevanagari-Regular";src:url("../unicode18/data/NotoSansDevanagari-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansEgyptianHieroglyphs-Regular";src:url("../unicode18/data/NotoSansEgyptianHieroglyphs-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansEthiopic-Regular";src:url("../unicode18/data/NotoSansEthiopic-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansGeorgian-Regular";src:url("../unicode18/data/NotoSansGeorgian-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansGujarati-Regular";src:url("../unicode18/data/NotoSansGujarati-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansGurmukhi-Regular";src:url("../unicode18/data/NotoSansGurmukhi-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansHebrew-Regular";src:url("../unicode18/data/NotoSansHebrew-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansKannada-Regular";src:url("../unicode18/data/NotoSansKannada-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansKhmer-Regular";src:url("../unicode18/data/NotoSansKhmer-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansLao-Regular";src:url("../unicode18/data/NotoSansLao-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansMalayalam-Regular";src:url("../unicode18/data/NotoSansMalayalam-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansMath-Regular";src:url("../unicode18/data/NotoSansMath-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansMongolian-Regular";src:url("../unicode18/data/NotoSansMongolian-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansMyanmar-Regular";src:url("../unicode18/data/NotoSansMyanmar-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansNKo-Regular";src:url("../unicode18/data/NotoSansNKo-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansOriya-Regular";src:url("../unicode18/data/NotoSansOriya-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansSignWriting-Regular";src:url("../unicode18/data/NotoSansSignWriting-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansSinhala-Regular";src:url("../unicode18/data/NotoSansSinhala-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansSymbols-Regular";src:url("../unicode18/data/NotoSansSymbols-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansSymbols2-Regular";src:url("../unicode18/data/NotoSansSymbols2-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansSyriac-Regular";src:url("../unicode18/data/NotoSansSyriac-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansTamil-Regular";src:url("../unicode18/data/NotoSansTamil-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansTelugu-Regular";src:url("../unicode18/data/NotoSansTelugu-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansThaana-Regular";src:url("../unicode18/data/NotoSansThaana-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansThai-Regular";src:url("../unicode18/data/NotoSansThai-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansTifinagh-Regular";src:url("../unicode18/data/NotoSansTifinagh-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSansVai-Regular";src:url("../unicode18/data/NotoSansVai-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSerifTangut-Regular";src:url("../unicode18/data/NotoSerifTangut-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NotoSerifTibetan-Regular";src:url("../unicode18/data/NotoSerifTibetan-Regular.ttf");font-display:swap;}
+@font-face{font-family:"NewJigmo3";src:url("../unicode18/data/NewJigmo3.woff2");font-display:swap;unicode-range:U+30000-33479;}
+@font-face{font-family:"AtlasPixelBMP-Regular";src:url("AtlasPixelBMP-Regular.woff");font-display:swap;}
+@font-face{font-family:"AtlasPixelSMP-Regular";src:url("AtlasPixelSMP-Regular.woff");font-display:swap;}
+.hverge{font-family:"Hverge","Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","NotoSansSC-Regular","NotoSans-Regular","AlariXuwasunJurchen-Regular","NotoMusic-Regular","NotoSansArabic-Regular","NotoSansArmenian-Regular","NotoSansBengali-Regular","NotoSansCanadianAboriginal-Regular","NotoSansCherokee-Regular","NotoSansCuneiform-Regular","NotoSansDevanagari-Regular","NotoSansEgyptianHieroglyphs-Regular","NotoSansEthiopic-Regular","NotoSansGeorgian-Regular","NotoSansGujarati-Regular","NotoSansGurmukhi-Regular","NotoSansHebrew-Regular","NotoSansKannada-Regular","NotoSansKhmer-Regular","NotoSansLao-Regular","NotoSansMalayalam-Regular","NotoSansMath-Regular","NotoSansMongolian-Regular","NotoSansMyanmar-Regular","NotoSansNKo-Regular","NotoSansOriya-Regular","NotoSansSignWriting-Regular","NotoSansSinhala-Regular","NotoSansSymbols-Regular","NotoSansSymbols2-Regular","NotoSansSyriac-Regular","NotoSansTamil-Regular","NotoSansTelugu-Regular","NotoSansThaana-Regular","NotoSansThai-Regular","NotoSansTifinagh-Regular","NotoSansVai-Regular","NotoSerifTangut-Regular","NotoSerifTibetan-Regular","NewJigmo3","Malgun Gothic","Yu Gothic","PingFang SC","Microsoft YaHei","Nirmala UI","Segoe UI Historic","Segoe UI Symbol","SimSun-ExtB","MingLiU-ExtB","SimSun-ExtG","Jigmo2","Jigmo3","UniHieroglyphica","Kaiyuan Small Seal","AtlasPixelBMP-Regular","AtlasPixelSMP-Regular",system-ui,sans-serif;font-kerning:normal;font-synthesis:none;}
+.hverge:lang(ja){font-family:"Hverge","Hiragino Sans","Yu Gothic","Meiryo","Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","NotoSansSC-Regular","NotoSans-Regular","AlariXuwasunJurchen-Regular","NotoMusic-Regular","NotoSansArabic-Regular","NotoSansArmenian-Regular","NotoSansBengali-Regular","NotoSansCanadianAboriginal-Regular","NotoSansCherokee-Regular","NotoSansCuneiform-Regular","NotoSansDevanagari-Regular","NotoSansEgyptianHieroglyphs-Regular","NotoSansEthiopic-Regular","NotoSansGeorgian-Regular","NotoSansGujarati-Regular","NotoSansGurmukhi-Regular","NotoSansHebrew-Regular","NotoSansKannada-Regular","NotoSansKhmer-Regular","NotoSansLao-Regular","NotoSansMalayalam-Regular","NotoSansMath-Regular","NotoSansMongolian-Regular","NotoSansMyanmar-Regular","NotoSansNKo-Regular","NotoSansOriya-Regular","NotoSansSignWriting-Regular","NotoSansSinhala-Regular","NotoSansSymbols-Regular","NotoSansSymbols2-Regular","NotoSansSyriac-Regular","NotoSansTamil-Regular","NotoSansTelugu-Regular","NotoSansThaana-Regular","NotoSansThai-Regular","NotoSansTifinagh-Regular","NotoSansVai-Regular","NotoSerifTangut-Regular","NotoSerifTibetan-Regular","NewJigmo3","Malgun Gothic","Yu Gothic","PingFang SC","Microsoft YaHei","Nirmala UI","Segoe UI Historic","Segoe UI Symbol","SimSun-ExtB","MingLiU-ExtB","SimSun-ExtG","Jigmo2","Jigmo3","UniHieroglyphica","Kaiyuan Small Seal","AtlasPixelBMP-Regular","AtlasPixelSMP-Regular",system-ui,sans-serif}
+.hverge:lang(zh-Hant){font-family:"Hverge","PingFang TC","Microsoft JhengHei","Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","NotoSansSC-Regular","NotoSans-Regular","AlariXuwasunJurchen-Regular","NotoMusic-Regular","NotoSansArabic-Regular","NotoSansArmenian-Regular","NotoSansBengali-Regular","NotoSansCanadianAboriginal-Regular","NotoSansCherokee-Regular","NotoSansCuneiform-Regular","NotoSansDevanagari-Regular","NotoSansEgyptianHieroglyphs-Regular","NotoSansEthiopic-Regular","NotoSansGeorgian-Regular","NotoSansGujarati-Regular","NotoSansGurmukhi-Regular","NotoSansHebrew-Regular","NotoSansKannada-Regular","NotoSansKhmer-Regular","NotoSansLao-Regular","NotoSansMalayalam-Regular","NotoSansMath-Regular","NotoSansMongolian-Regular","NotoSansMyanmar-Regular","NotoSansNKo-Regular","NotoSansOriya-Regular","NotoSansSignWriting-Regular","NotoSansSinhala-Regular","NotoSansSymbols-Regular","NotoSansSymbols2-Regular","NotoSansSyriac-Regular","NotoSansTamil-Regular","NotoSansTelugu-Regular","NotoSansThaana-Regular","NotoSansThai-Regular","NotoSansTifinagh-Regular","NotoSansVai-Regular","NotoSerifTangut-Regular","NotoSerifTibetan-Regular","NewJigmo3","Malgun Gothic","Yu Gothic","PingFang SC","Microsoft YaHei","Nirmala UI","Segoe UI Historic","Segoe UI Symbol","SimSun-ExtB","MingLiU-ExtB","SimSun-ExtG","Jigmo2","Jigmo3","UniHieroglyphica","Kaiyuan Small Seal","AtlasPixelBMP-Regular","AtlasPixelSMP-Regular",system-ui,sans-serif}

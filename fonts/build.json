@@ -1,0 +1,174 @@
+{
+ "family": "Hverge",
+ "version": "2.000",
+ "unicode": "18.0.0",
+ "glyphs": 1189,
+ "codepoints": 1188,
+ "features": [
+  "kern",
+  "case"
+ ],
+ "faces": {
+  "Thin": {
+   "weight": 100,
+   "italic": false,
+   "ttf": "fcfa88ed73212360345921978661fe1c484150e057d29f8df7f7da3697b79882",
+   "woff2": "7fdaea177ace207b0db5680a6ea6f8e0e33adf43a908f854b5476a63c173bc51"
+  },
+  "ThinItalic": {
+   "weight": 100,
+   "italic": true,
+   "ttf": "9053e907a24b7a52e9a05af8ae9d094196fb4bda8787114388b2aa8c99377de1",
+   "woff2": "94814697220d4a12b2449abd6b511adebbe291767dc045b43f5527ce501d1fb7"
+  },
+  "ExtraLight": {
+   "weight": 200,
+   "italic": false,
+   "ttf": "925db1d7393046869757d6ff87e0454096f9dce4094566497e044afda37b52ce",
+   "woff2": "514a848cc611447b295e8538fba43fb0b20a66c96aff5b9aa8b83ecd530be26c"
+  },
+  "ExtraLightItalic": {
+   "weight": 200,
+   "italic": true,
+   "ttf": "8a2620b7edfbcf97214067bb1a98e5e9829376c1995730c103810ba1568d3e14",
+   "woff2": "bcfcf1bea740565567ef856dda105f15f40db1a5aa91d356e125a6b2d2c416ba"
+  },
+  "Light": {
+   "weight": 300,
+   "italic": false,
+   "ttf": "0d53359be6eb01353c799f6169942176ca65050167e64b16434597c77f2a38dd",
+   "woff2": "ce0cc6bb4e8d38a0271eabd10bf15636968177a226b38810f8deb6b6468e53ff"
+  },
+  "LightItalic": {
+   "weight": 300,
+   "italic": true,
+   "ttf": "3594bc82b52122d7f419d9fb2e9fce60b386227fdcf15b7e151f5913cfc88a3d",
+   "woff2": "b9f5255666b1d302147f04fd2be0c8a92ada1e965ca5d18f574786b115918678"
+  },
+  "Regular": {
+   "weight": 400,
+   "italic": false,
+   "ttf": "3f54eae21f6521e2143bd8d179cdff60cb2179d8e9fff435a731f67e3ecf6795",
+   "woff2": "c853ab5045c5c55c43debb7e35b8ec53e550038f821e5e6b8a674f90a74ca4cc"
+  },
+  "Italic": {
+   "weight": 400,
+   "italic": true,
+   "ttf": "2008511ea69ad9db7ff4b01bc0620f6814e76779c46663bdf2e63483d7611d8b",
+   "woff2": "8e1d6b6e61705e4b220d2644b46938520cddced30d811d0ba3fd06ee530e710b"
+  },
+  "Medium": {
+   "weight": 500,
+   "italic": false,
+   "ttf": "6ab34c585ccfdeee8d05f25f0323c2ee515f828f7519de1fe930b1662cf0e093",
+   "woff2": "c128d85f02e4d73cc2fc99f18765f24ef284ce56be93e40d4c87b2bab27112d8"
+  },
+  "MediumItalic": {
+   "weight": 500,
+   "italic": true,
+   "ttf": "a310083180ef1a4da33d55fd712d738f74a5706a3a3ecd0453f9eabe8f18af33",
+   "woff2": "1bb30bda966845a0cc3d95b2ecb364a9f86bec5c1f9918919914e808bfa53115"
+  },
+  "SemiBold": {
+   "weight": 600,
+   "italic": false,
+   "ttf": "184a2b5fd093626fe7c459b96d3560d2c93635c5be1c2fea3ff7c1edd6b0e00e",
+   "woff2": "525c0c99dc4ed897d7ba6d4f3ca1bd1ebe4ddf7cce9afcccb91adea24c5caf5d"
+  },
+  "SemiBoldItalic": {
+   "weight": 600,
+   "italic": true,
+   "ttf": "e348854abcbd65537f7f659dc4d719117032f35c2d2834c947716123b527c724",
+   "woff2": "3e744bfcf1f144bab566b7aab59e9f8bcda51eeb9f5b4f4955c3602782662500"
+  },
+  "Bold": {
+   "weight": 700,
+   "italic": false,
+   "ttf": "eeb43e7687666dae68a4708b4fd274e7c8b95eab12bd62f6f74743c351d5aeba",
+   "woff2": "60ac1b52531294a18a02912137f8e8f9c3abaa11b28e8dfac676e65513591f16"
+  },
+  "BoldItalic": {
+   "weight": 700,
+   "italic": true,
+   "ttf": "c1d5cb02e1c5b6ae7a6d509f1beca8397adc4239b7297c96ea652434d21e6989",
+   "woff2": "84c8b970e922e41213dd445698c4d8989b65c5018b96b99051050c5d1c8d82db"
+  },
+  "ExtraBold": {
+   "weight": 800,
+   "italic": false,
+   "ttf": "143bc1636bbb3b4ce20e34e66f896b9ec8f3b8959fa71b655a4f243ac8e5ccb2",
+   "woff2": "c007002428aeb33b0743fa703527abc8d733368d29aab3fb61ca55a9dabf5098"
+  },
+  "ExtraBoldItalic": {
+   "weight": 800,
+   "italic": true,
+   "ttf": "d03e7358f448406efc2f196c83c41c1115b83f6d1e8143cef739cb45830afa79",
+   "woff2": "0e6267ce1002af3cb27c5dc90db194e0575dd387ca2b4781bef4ab03edc0e1e5"
+  },
+  "Black": {
+   "weight": 900,
+   "italic": false,
+   "ttf": "c7403e66ee82eb4ba34c33f5bc73ebb062223c9ef3fa05770d5f461d99397b62",
+   "woff2": "475a822739ab8f24ba76b2dfafd057da5e12172ca644b587b79032149f1b7065"
+  },
+  "BlackItalic": {
+   "weight": 900,
+   "italic": true,
+   "ttf": "04c5a18f6376127aae695fb037dc3896dd845dec42eca43c37eb824ca665c657",
+   "woff2": "5fa5339bc3a21d9cf29f38e446e26d03780125f2407cc7f09ef919204a3f6f31"
+  }
+ },
+ "stats": {
+  "encoded": 172808,
+  "format_or_ignorable": 439,
+  "scope": 172369,
+  "native": 1188,
+  "package": 97962,
+  "remaining": 74407
+ },
+ "assets": {
+  "Hverge-Regular.woff2": "c853ab5045c5c55c43debb7e35b8ec53e550038f821e5e6b8a674f90a74ca4cc",
+  "NotoSansSC-Regular.ttf": "6f86bc67d629288ac5ec074a339214b8dc477df76dc6f21b98476dd1ad348bce",
+  "NotoSans-Regular.ttf": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+  "AlariXuwasunJurchen-Regular.otf": "41c71fc276e80044034e9719779c7cbcb2ec9f4329e49eae9e37d27b06469df7",
+  "NotoMusic-Regular.ttf": "625f94ccd70d2775feec2b3fc8f40119ad45c6690c86fcc01aed36debd50e442",
+  "NotoSansArabic-Regular.ttf": "ceea25b464a656dc3b26849bab9356740401af62aedf1bfa8b7f0d9b75925b1b",
+  "NotoSansArmenian-Regular.ttf": "c3332abfe298018517d7f5b687a9c0f5c92f163ea9258f23934eaa7a9378f40e",
+  "NotoSansBengali-Regular.ttf": "6300c5370cd688b0641343de4c786de6d412bb6c578d129dae75e93a0322dcab",
+  "NotoSansCanadianAboriginal-Regular.ttf": "70735441641a0a90f9f1baa45c7340deea77f19c5829fc71162bb443acad2ca7",
+  "NotoSansCherokee-Regular.ttf": "b1fc4e947c0647dc79e88a6583c3b50d81d533732cd9be821d4d4999def842cd",
+  "NotoSansCuneiform-Regular.ttf": "f43c85fc3ca6c8ad14e9724829e3aacbc670d1eb3c1528ef6a381e631d8093d1",
+  "NotoSansDevanagari-Regular.ttf": "385e78e6359a9d88a0f243d53b1209d7548361ba2194e2b9ec779bcaa7e8949d",
+  "NotoSansEgyptianHieroglyphs-Regular.ttf": "c90b1641864750e14f6a49b8d52d566393dc0a362b5b0fa525f44173622ee571",
+  "NotoSansEthiopic-Regular.ttf": "e3a81ca66eb6d6b1a50a287c1dba18195541f69e0986f8b49a42658aa592ff0d",
+  "NotoSansGeorgian-Regular.ttf": "b36ab61cbdd820ffd32f957f704f5bf0c53655e820b7a64001091058919a11a6",
+  "NotoSansGujarati-Regular.ttf": "8d5c22d7b729ef2839e6d1fe2cde77b2d083907be3659bca63676baa76e01fd6",
+  "NotoSansGurmukhi-Regular.ttf": "bbde4d85fdfb998eff6921cb2c7a9a7924a1c95560a6aa9a06172530e4f596da",
+  "NotoSansHebrew-Regular.ttf": "a7fa16fffb27bedb060a0866267c29e9859aeb9c21cc33f5b3aaf6eb062eca85",
+  "NotoSansKannada-Regular.ttf": "5c804033c57f2c2844b1cd425f45b9a78d81d2f71bf358351b24258ebe168aea",
+  "NotoSansKhmer-Regular.ttf": "5c1ec068352f1e1fe8e7a3218230360d054e104d377ef40c0423b17c34c3c259",
+  "NotoSansLao-Regular.ttf": "4a64d40850990992913d4be44b2e87a93d52f76882c1f0c0755edcb12ec57aa2",
+  "NotoSansMalayalam-Regular.ttf": "42eb462ff13e820ebbeaaec4e7b426bd1de145d02cef8b634f5a3efd376b513c",
+  "NotoSansMath-Regular.ttf": "80b61fd613d3519197e64fff6f7e71fdc7f3e6526440ea4115b554ef7fd59af7",
+  "NotoSansMongolian-Regular.ttf": "f82ad19e5653e710e0c30a031eebac2fc9d108a0406ca8bbc458559ef26136d4",
+  "NotoSansMyanmar-Regular.ttf": "9dd2bc76a822a974efce803a4b07302d14d01d5c1fa9e33a258d15a9cb513a7d",
+  "NotoSansNKo-Regular.ttf": "389f4082894bf1833dc5f140a282496114366b410779fbb16b3486f4660e9313",
+  "NotoSansOriya-Regular.ttf": "b8d8bd784b9d09c0668233437359913c93a3a83bf37d92ecde859e2bc728a0e0",
+  "NotoSansSignWriting-Regular.ttf": "20536bf5b53467b13b9fd90cfe97305e61b56eebf59252c15ca92d78fe30a5c9",
+  "NotoSansSinhala-Regular.ttf": "a966549310b2d3046ba25bbeef11985428ff9356fa656fd6118bc90fb82df031",
+  "NotoSansSymbols-Regular.ttf": "8f02f31959bbdf6061547a188248e13f84dc5fdd940326ec494675f453f072bb",
+  "NotoSansSymbols2-Regular.ttf": "630846d528dbe4c4981370a4d0a9475a1fd1491a129bb411f8e157cdb5de13c6",
+  "NotoSansSyriac-Regular.ttf": "7e05622602dd5333006807f61b30452a94cca0a0791047a120edff00cf189082",
+  "NotoSansTamil-Regular.ttf": "6532db33b8b264abe3a098a40619feb489b5ddf5ab1d2b46e72b51eeb548001b",
+  "NotoSansTelugu-Regular.ttf": "2c05072e8018a9be1cb0582953d9edf9a0cf129cdfb74e611de763b09c411f7f",
+  "NotoSansThaana-Regular.ttf": "bb219bc7cbe681caab69bda873e38d088c723a565adb8c823d5923dade24aa63",
+  "NotoSansThai-Regular.ttf": "404ddfb5ed0aaa6b6ec8a85700d682978992062d67da93903967b56cbd9a4acc",
+  "NotoSansTifinagh-Regular.ttf": "72066fbbf300dc08644b1f1a30fa25b205c9c15c82e1566d1f4aae2ebf00659c",
+  "NotoSansVai-Regular.ttf": "856da71a5593f62298fac5cdeb3bd8b3332ceebd8cca3cfd590250602dcb706b",
+  "NotoSerifTangut-Regular.ttf": "788a67394f60f7cf1bd6f08aa3ac5d933e2612e82816a6ba718050724e32659e",
+  "NotoSerifTibetan-Regular.ttf": "3dd3876c670008cef5e29a79392fc8874d9bb9e349fc54755b2861c050c0fd7c",
+  "NewJigmo3.woff2": "d522843d5a5d60c39d1399115cb15940b910c5b2cb3bd09487e4c22048d28b03",
+  "AtlasPixelBMP-Regular.woff": "4da15d1aec02264cfccad3d03a9e48127ddce02ec7c14a8b0d931fa09dcb937f",
+  "AtlasPixelSMP-Regular.woff": "30de30ecd681ebe60b8a8c657e6ac3074dd14851193f8b866647cded44eadea7"
+ }
+}
